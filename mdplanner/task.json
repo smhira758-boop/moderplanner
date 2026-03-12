@@ -1,0 +1,41 @@
+{
+    "tasks": [
+        {
+            "text": "exersise",
+            "done": true
+        },
+        {
+            "text": "study",
+            "done": true
+        },
+        {
+            "text": "project",
+            "done": true
+        },
+        {
+            "text": "fast",
+            "done": false
+        }
+    ],
+    "notes": "anything habi jubi \n\n",
+    "calendar": {
+        "2026-02-11": [
+            "school"
+        ],
+        "2026-02-24": [
+            "done 1 thing"
+        ]
+    },
+    "versity": {
+        "math": {
+            "notes": "",
+            "done": false
+        },
+        "english": {
+            "notes": "",
+            "done": false
+        }
+    },
+    "streak": 0,
+    "last_study_date": ""
+}
